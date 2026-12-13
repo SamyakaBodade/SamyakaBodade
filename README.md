@@ -1,22 +1,14 @@
 📊 Power BI – IGT Data Analysis Project
 
-
-
 📌 Project Overview
 
-
-
 This project is an interactive data analysis dashboard developed using Microsoft Power BI during my 3-month internship at Infinite Graphix Technologies Pvt. Ltd., Pune.
-
-
 
 The dashboard helps analyze and visualize business data, including sales, customer information, and business performance. It presents information through interactive charts, graphs, and filters to make data easier to understand.
 
 
 
 🎯 Project Objectives
-
-
 
 \- Analyze sales and customer-related data.
 
@@ -32,8 +24,6 @@ The dashboard helps analyze and visualize business data, including sales, custom
 
 🛠️ Tools and Technologies
 
-
-
 \- Microsoft Power BI Desktop
 
 \- Data Analysis
@@ -45,8 +35,6 @@ The dashboard helps analyze and visualize business data, including sales, custom
 
 
 📈 Dashboard Features
-
-
 
 \- Interactive charts and visualizations.
 
@@ -60,8 +48,6 @@ The dashboard helps analyze and visualize business data, including sales, custom
 
 📂 Project Files
 
-
-
 \- "power bi igt project.pbix" – Power BI dashboard and analysis file.
 
 \- "dashboard.png" – Dashboard preview.
@@ -71,8 +57,6 @@ The dashboard helps analyze and visualize business data, including sales, custom
 
 
 💼 Internship Details
-
-
 
 Organization: Infinite Graphix Technologies Pvt. Ltd., Pune
 
@@ -84,17 +68,10 @@ Role: Data Analyst Intern
 
 👩‍💻 Created By
 
-
-
 Samyaka Bodade
-
 B.Tech Computer Engineering Student
 
-
-
 🚀 How to Explore the Project
-
-
 
 1\. Download the ".pbix" file from this repository.
 
@@ -105,8 +82,6 @@ B.Tech Computer Engineering Student
 
 
 📌 Note
-
-
 
 This project was developed as part of my internship learning experience. The dashboard demonstrates practical exposure to data analysis and visualization using Power BI.
 
